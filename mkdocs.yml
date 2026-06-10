@@ -1,0 +1,50 @@
+site_name: 我们凭什么相信
+site_description: 用寓言讲述证据、推理与判断
+site_author: Fabula Skill
+site_url: "https://shenzhongchao.github.io/science-fable/"
+
+docs_dir: drafts
+
+theme:
+  name: material
+  language: zh
+  font:
+    text: Noto Serif SC
+    code: Roboto Mono
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: brown
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: 切换至深色模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: brown
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: 切换至浅色模式
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+plugins:
+  - search:
+      lang:
+        - zh
+        - en
+  - awesome-pages
+
+extra_css:
+  - stylesheets/extra.css
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/shenzhongchao/science-fable

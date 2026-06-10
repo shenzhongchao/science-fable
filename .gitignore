@@ -1,0 +1,13 @@
+# MkDocs build output
+site/
+
+# Obsidian
+.obsidian/
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
