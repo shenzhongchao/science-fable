@@ -5,6 +5,9 @@ site_url: "https://shenzhongchao.github.io/science-fable/"
 
 docs_dir: drafts
 
+repo_url: https://github.com/shenzhongchao/fabula-skill
+repo_name: fabula-skill
+
 theme:
   name: material
   language: zh
